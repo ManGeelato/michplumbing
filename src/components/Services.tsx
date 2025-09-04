@@ -83,7 +83,7 @@ const Services = () => {
               Mich Plumbing Services
             </h3>
             <p className="text-lg text-gray-600">
-              Professional plumbing solutions for residential and commercial properties
+              Remeber, When it's time to call a plumber, It's time to call a plumber
             </p>
           </div>
 
