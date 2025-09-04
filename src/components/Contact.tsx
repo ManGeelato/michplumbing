@@ -71,16 +71,7 @@ const Contact = () => {
                   <div className="bg-green-600 p-3 rounded-lg">
                     <Mail className="h-6 w-6" />
                   </div>
-                  <div>
-                    <h4 className="font-semibold text-lg">Email</h4>
-                    <a 
-                      href="mailto:info@michplumbing.co.za" 
-                      className="text-green-400 hover:text-green-300 transition-colors"
-                    >
-                      info@michplumbing.co.za
-                    </a>
-                    <p className="text-gray-400 text-sm">We'll respond within 24 hours</p>
-                  </div>
+                 
                 </div>
 
                 <div className="flex items-start space-x-4">
