@@ -138,6 +138,12 @@ const Footer = () => {
             <p className="text-gray-400 text-sm">
               © 2025 Mich Plumbing Services & Des Waterproofing. All rights reserved.
             </p>
+            <p className="text-gray-400 text-sm">
+              © 2025 Designed by
+                <a href="https://emmanuelkaome-mangeelato.vercel.app/" target="_blank"
+                  >Emmanuel 'Gadaffi' Kaome</a
+                >
+            </p>
             <div className="flex space-x-6 mt-4 md:mt-0">
               <a href="#" className="text-gray-400 hover:text-blue-400 transition-colors text-sm">
                 Privacy Policy
